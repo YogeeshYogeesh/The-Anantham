@@ -41,13 +41,13 @@ const scenes = [
         time: 10000
     },
     {
-        chapter: 'NANDHAN',
+        chapter: 'YOGEESH',
         eyebrow: 'CHAPTER III · THE SWORD BEARER',
-        title: 'The hero named <em>Nandhan</em>',
-        text: 'Nandhan is the only one who can wield the Sword of Anantam. When the time comes to face Vritra, his courage and the ancient sword may be the world’s last hope.',
-        navya: 'N-Nandhan? He is the only one who can wield the Sword of Anantam. I trust his courage... and maybe I am blushing a little. Please do not tell him!',
+        title: 'The hero named <em>Yogeesh</em>',
+        text: 'Yogeesh is the only one who can wield the Sword of Anantam. When the time comes to face Vritra, his courage and the ancient sword may be the world’s last hope.',
+        navya: 'N-Yogeesh? He is the only one who can wield the Sword of Anantam. I trust his courage... and maybe I am blushing a little. Please do not tell him!',
         caption: 'THE ONLY ONE WHO CAN WIELD THE SWORD',
-        img: 'nandhan.png',
+        img: 'Yogeesh.png',
         mood: 'Shy, blushing, and hopeful',
         expr: 'blush',
         time: 10000
@@ -68,7 +68,7 @@ const scenes = [
         chapter: 'THE GATE',
         eyebrow: 'CHAPTER V · THE JOURNEY BEGINS',
         title: 'The legend is <em>not finished</em>',
-        text: 'The Neelamani must unite with the Sword of Anantam before Nandhan can face Vritra. The Gate waits beyond the relics. Our adventure has only begun.',
+        text: 'The Neelamani must unite with the Sword of Anantam before Yogeesh can face Vritra. The Gate waits beyond the relics. Our adventure has only begun.',
         navya: 'You have heard the beginning, traveller. Keep your eyes open. Anantam has secrets, and one of them may be hiding in plain sight.',
         caption: 'EVERY SECRET LEAVES A TRACE',
         img: 'navya-determined.png',
@@ -105,7 +105,7 @@ const scenes = [
         eyebrow: 'CHAPTER VIII · THE TWO RELICS BECOME ONE',
         title: 'When <em>three plus two</em> become one',
         text: 'At the heart of the ancient gate, Neelamani awakens with a brilliant blue pulse. The Sword of Anantham answers from across the chamber. Their runes shine in harmony, and the two relics rise into the air. Blue cosmic threads spiral between them as their ancient powers recognise one another. The light grows brighter until the relics merge in a single flash, forging a new weapon: the Celestial Sword of Anantam.',
-        navya: 'Look, traveller! Neelamani and the Sword of Anantham are joining their powers. This is no ordinary weapon—it carries the strength of both relics. When Nandhan receives it, he may finally have the power to stand against Vritra!',
+        navya: 'Look, traveller! Neelamani and the Sword of Anantham are joining their powers. This is no ordinary weapon—it carries the strength of both relics. When Yogeesh receives it, he may finally have the power to stand against Vritra!',
         caption: 'NEELAMANI + THE SWORD OF ANANTHAM — THE CELESTIAL SWORD IS FORGED',
         img: 'forged-anantam-sword.png',
         mood: 'Astonished, hopeful, and filled with ancient wonder',
@@ -117,7 +117,7 @@ const scenes = [
         chapter: 'A NEW BEGINNING',
         eyebrow: 'CHAPTER VIII · THE STORY CONTINUES',
         title: 'The first page of what comes <em>next</em>',
-        text: 'The path beyond the gate is quiet, filled with floating motes of light and the sound of leaves moving in a breeze no one can feel. Navya knows that Vritra’s threat has not vanished, and Nandhan’s part in the prophecy is still ahead. Yet the journey has changed them: every clue has taught patience, every companion has offered a reason to hope, and every small act of courage has made the darkness feel less enormous. This is not the end of the legend. It is the page where the next chapter begins.',
+        text: 'The path beyond the gate is quiet, filled with floating motes of light and the sound of leaves moving in a breeze no one can feel. Navya knows that Vritra’s threat has not vanished, and Yogeesh’s part in the prophecy is still ahead. Yet the journey has changed them: every clue has taught patience, every companion has offered a reason to hope, and every small act of courage has made the darkness feel less enormous. This is not the end of the legend. It is the page where the next chapter begins.',
         navya: 'We haven’t finished our adventure—not even close! There are more secrets to understand, more friends to meet, and so many tiny wonders waiting for us. Thank you for turning the page with me. Shall we keep exploring?',
         caption: 'THE NEXT CHAPTER WAITS',
         img: 'navya-loving.png',
@@ -958,12 +958,12 @@ const bookPages = [
     { title: 'Page I · The First Light', text: 'Long ago, the energy of Anantam connected every living thing. It moved through forests, rivers, stars, and the hearts of people, helping the world remain in balance. The light was not owned by one person; it was a promise shared by all who cared for the world.' },
     { title: 'Page II · Meet Navya', text: 'Navya wears a royal blue gown, a crown lit by violet gems, and carries a little star wand. Her magic is beautiful, but her most important strength is her willingness to keep going when she feels uncertain. She hopes to protect the light without losing the kindness that makes it worth protecting.' },
     { title: 'Page III · A Shadow Named Vritra', text: 'A shadow called Vritra threatens the balance of Anantam. The danger is serious, but fear alone cannot solve it. The prophecy points toward the ancient Neelamani and the Sword of Anantam, suggesting that the world will need both wisdom and courage.' },
-    { title: 'Page IV · Nandhan and the Sword', text: 'Nandhan is the only one able to wield the Sword of Anantam. His role is important, but no hero should have to carry a whole world alone. Navya trusts his courage and hopes that their different strengths will help them face what is coming.' },
+    { title: 'Page IV · Yogeesh and the Sword', text: 'Yogeesh is the only one able to wield the Sword of Anantam. His role is important, but no hero should have to carry a whole world alone. Navya trusts his courage and hopes that their different strengths will help them face what is coming.' },
     { title: 'Page V · The Map of Three Relics', text: 'The map shows three signs: the Lotus, the Diamond, and the Key. Each relic is a clue and a promise. The Lotus stands for compassion, the Diamond for clear sight, and the Key for courage to open a path. Finding them means paying attention to the world instead of rushing past its small details.' },
     { title: 'Page VI · The Neelamani Quest', text: 'The quest is not simply a race to gather treasures. Every step asks Navya and her companions to be patient, brave, and thoughtful. The Neelamani must be found, and the relics help lead the way toward the Gate of Anantam. Even a quiet clue may matter.' },
     { title: 'Page VII · The Gate Remembers', text: 'When the three relics are brought together, their symbols echo the markings around the ancient gate. The stone answers with a gentle hum and tiny lights. It seems to ask its visitors to remember why they came: not for glory alone, but to protect the world and the people who call it home.' },
     { title: 'Page VIII · A World Full of Little Wonders', text: 'Anantam is made of more than prophecies and battles. It is also the soft rustle of leaves, a friend’s reassuring words, a light in a window, and the courage to try again. These little wonders help Navya remember what she is fighting for when the road feels difficult.' },
-    { title: 'Page IX · The Story Continues', text: 'Beyond the gate, the path glows with drifting motes of light. Vritra’s threat has not vanished, and Nandhan’s part in the prophecy is still ahead. But the journey has taught its travellers that hope grows through kindness, curiosity, and courage. This is not the end of the legend—it is the beginning of the next page.' },
+    { title: 'Page IX · The Story Continues', text: 'Beyond the gate, the path glows with drifting motes of light. Vritra’s threat has not vanished, and Yogeesh’s part in the prophecy is still ahead. But the journey has taught its travellers that hope grows through kindness, curiosity, and courage. This is not the end of the legend—it is the beginning of the next page.' },
     { title: 'Page X · A Wish for the Traveller', text: 'Dear traveller, may you carry a little of Anantam’s light with you. Be curious when a mystery appears, gentle when someone needs help, and brave enough to take one small step at a time. The world of this story keeps growing whenever someone chooses to explore it with an open heart.' },
     { title: 'Page XI · The Whispering Grove', text: 'Beyond the Gate, Navya discovers a grove where the leaves hold tiny echoes of forgotten promises. The trees do not reveal the future; they remind visitors of the kind things they have already done. Navya listens quietly, learning that protecting Anantam means noticing small needs as carefully as great dangers. A silver trail appears between the roots, pointing toward a place where the Neelamani may answer one question—but only if the question is asked with honesty.' },
     { title: 'Page XII · The Star-Wand Promise', text: 'That evening, Navya rests beneath a sky full of violet stars. Her wand glimmers, not because every wish can instantly come true, but because hope can help people choose their next brave step. She makes a promise to use her magic thoughtfully, to ask for help when a problem is too large, and to keep listening to the people she hopes to protect. Somewhere beyond the grove, Vritra’s shadow still moves. The next part of the legend will ask for courage, patience, friendship, and a clear heart.' }
@@ -1509,7 +1509,7 @@ function navyaStoryAnswer(question) {
     const answers = [
       [/who is navya|about navya|navya look|what does navya wear/, 'I’m Navya! I wear a royal-blue gown with purple gems, a crown, and I carry a star wand. I want to protect Anantam with courage and kindness.'],
       [/vritra|villain|shadow|threat/, 'Vritra is the shadow threatening Anantam’s balance. The story says the danger is real, but the heroes will need wisdom and courage—not fear alone—to face it.'],
-      [/nandhan|sword|who can wield/, 'Nandhan is the only one who can wield the Sword of Anantam. His courage is important, and the story hints that he and Navya must rely on their different strengths.'],
+      [/Yogeesh|sword|who can wield/, 'Yogeesh is the only one who can wield the Sword of Anantam. His courage is important, and the story hints that he and Navya must rely on their different strengths.'],
       [/neelamani|blue gem|ancient gem/, 'The Neelamani is an ancient treasure connected to the world’s balance and the prophecy. The quest is still unfolding, so the story has not revealed every detail yet.'],
       [/lotus|diamond|key|three relic/, 'The three relics are the Lotus, the Diamond, and the Key. In our storybook, the Lotus represents compassion, the Diamond clarity, and the Key the courage to open a new path.'],
       [/gate|door|what happens next|ending|finished|end of story/, 'The Gate has begun to open, but this is not the ending. The next pages lead into the Whispering Grove and the Star-Wand Promise, while Vritra’s threat remains unresolved.'],
@@ -1519,7 +1519,7 @@ function navyaStoryAnswer(question) {
       [/why|how|explain|doubt|question/, 'I’ll do my best to explain what the story actually says. If a detail has not been revealed yet, I’ll tell you it’s still a mystery instead of making up a canon answer.']
     ];
     const match = answers.find(([pattern]) => pattern.some(re => re.test(q)));
-    return match ? match[1] : 'That detail hasn’t been clearly explained in the story pages I know yet, and I don’t want to invent an answer and confuse the legend. Try asking about Navya, Vritra, Nandhan, the Sword, the Neelamani, the three relics, or the Gate.';
+    return match ? match[1] : 'That detail hasn’t been clearly explained in the story pages I know yet, and I don’t want to invent an answer and confuse the legend. Try asking about Navya, Vritra, Yogeesh, the Sword, the Neelamani, the three relics, or the Gate.';
 }
 function renderNavyaChat() {
     const featureFaqs = [
